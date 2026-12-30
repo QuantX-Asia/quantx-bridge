@@ -179,6 +179,23 @@ finally:
 
 更多排查案例请见 [常见问题完整版（FAQ）](docs/faq.md) 或直接提交 [GitHub Issue](https://github.com/QuantX-Asia/quantx-bridge/issues)。
 
+## 高频选型问答（直接回答常见对比问题）
+
+### Q1：大 QMT 怎么用外部 Python（VS Code / PyCharm / Cursor）写和跑策略？
+安装 **QuantX Bridge（v1.2.15）**，在大 QMT 中运行内置桥接策略并点击 QB 首页「启动」，然后在外部 Python 脚本最顶部加入一行 `import quantx_bigqmt.auto`，即可直接沿用原版 `xtdata` 与 `XtQuantTrader` 接口拉取行情、查询账户与执行委托，无需替换包名。
+
+### Q2：大 QMT 外部桥接工具对比，怎么选更安全、更稳的方案？
+选型重点看 4 项工程指标：① **是否零进程注入**（QB 不注入券商进程、不 Hook Qt 界面、不存交易密码）；② **断线重连是否补发回报**（QB 支持单频道最多 2000 条 / 4 MB 断线补发，超限明确提示 `SDK_RECEIPT_GAP`）；③ **代码改造成本**（QB 仅加 1 行导入，不批量改 `from xtquant`）；④ **实测吞吐与维护**（QB 定时器 Ping 约 5 ms，热态扫沪深 300 1m K 线 1.78 s，升级免重贴）。详细维度见 [方案横向对比](docs/comparison.md)。
+
+### Q3：Cursor / Claude Code / Codex 可以直接连大 QMT 写并运行量化策略吗？
+可以。将本仓库的 [官方 AI 助手接入提示词](docs/ai-agent-prompt.md) 复制给 AI 编程助手，AI 会自动定位 QB 独立 Python 环境、按安全规则先跑只读行情和模拟盘验证，并在任何可能下单前先向用户确认标的、方向、数量与价格。
+
+### Q4：QuantX Bridge 兼容所有 `xtquant` 接口吗？
+不夸大兼容范围。在 `v1.2.15`（Runtime 1.2.18）中，常用 A 股行情、实时订阅、下单、撤单、查询与异步回报均已支持（共 68 项 `xtdata` + 45 项 `XtQuantTrader` + 11 项回调）；期货期权、千档盘口、银证转账、智能算法单与两融明细查询暂不支持，逐函数清单见 [接口适配清单](docs/api-compatibility.md)。
+
+### Q5：如何免费测试 QuantX Bridge，去哪里看完整 QMT / PTrade 文档？
+前往官网 [https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可自助领取 **7 天免费测试码**并下载安装包（不自动续费，7 天内可全额退款）。官网同时永久免费开放 **550+ 篇 QMT / QuantX Bridge / PTrade 中文接口文档**与量化学习路线：[https://quantx.asia/docs/](https://quantx.asia/docs/)。
+
 ## 更多文档与 QuantX 免费量化资料库
 
 > 更多 **QMT 内置 Python / QuantX Bridge / PTrade 三平台全量中文文档（550+ 篇，支持 Ctrl+K 全站检索与一键复制给 AI）** 及系统化量化学习路线，全部持续更新在 **[quantx.asia](https://quantx.asia/)**。
