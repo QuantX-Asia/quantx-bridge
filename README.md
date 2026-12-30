@@ -224,7 +224,7 @@ finally:
 
 - **注册领取 7 天测试码（官网自助）**：[https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/)（注册网站账号即可领取授权码）
 - **问题反馈 / 接口需求**：欢迎直接提 [GitHub Issues](https://github.com/QuantX-Asia/quantx-bridge/issues)（附上 QB 版本号、Python 版本与报错截图）
-- **B 站主页（量化实战教程）**：[https://space.bilibili.com/1949596213](https://space.bilibili.com/1949596213)
+- **B 站主号「QuantX西蒙斯」（量化实战教程）**：[https://space.bilibili.com/1949596213](https://space.bilibili.com/1949596213)
 - **客服微信**：`muber-`（添加时请备注 `GitHub`，用于加入交流群与一对一报错排查）
 
 <details>
