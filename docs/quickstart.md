@@ -1,6 +1,6 @@
 # 快速开始与配置指南
 
-本文说明如何从零安装 QuantX Bridge（v1.2.14），完成大 QMT 桥接配置，并在 VS Code / PyCharm / Cursor 等外部 Python 环境中跑通第一个只读查询。
+本文说明如何从零安装 QuantX Bridge（v1.2.15），完成大 QMT 桥接配置，并在 VS Code / PyCharm / Cursor 等外部 Python 环境中跑通第一个只读查询。
 
 ## 环境要求
 
@@ -12,8 +12,8 @@
 
 1. 从官方固定链接下载压缩包：
    - 下载地址：[https://license.quantx.asia/qb/QuantXBridge.zip](https://license.quantx.asia/qb/QuantXBridge.zip)
-   - 当前版本：`v1.2.14`
-   - SHA-256：`060dfd61df17fb639d590bf4d5c11c787c4553a5a0d4879dee25f145cb0caeb6`
+   - 当前版本：`v1.2.15`（内置 QMT Runtime `1.2.18`）
+   - SHA-256：`4bf9ca8bcbea9ee28ecf08eec1550e4748ff52afb76c7a95c3c06a7e1f0e0a3c`
 2. 解压压缩包，双击运行其中的安装程序完成安装。
    - **注意**：安装和启动 QB 时请使用**普通用户权限直接双击运行**，不要右键“以管理员身份运行”，否则可能导致运行目录权限异常。
    - 安装目录建议保持默认或放在非系统盘的固定目录，避免含特殊字符或网盘同步目录。
@@ -29,7 +29,7 @@
 2. **复制并运行 QMT 内置桥接策略**
    - 点击 **「复制策略」**，打开已登录的大 QMT 客户端，新建/打开内置 Python 策略并粘贴保存，点击运行。
    - 看到 QB 配置页显示 QMT 策略已识别且版本一致即可。
-   - 升级说明：从 `v1.2.13` 等近期版本在线升级到 `v1.2.14` 后，QMT 内置桥接策略通常无需重新粘贴。
+   - 升级说明：从 `v1.2.14` 在线升级到 `v1.2.15` 后，QMT 内置桥接核心（1.2.18）未改动，桥接策略无需重新粘贴或重跑。
 3. **配置外部 Python 环境**
    - 点击 **「自动创建」** 让 QB 一键准备好独立的 Python 策略环境，或点击 **「选择」** 指向你本机已有的虚拟环境。
    - 点击底部 **「保存全部设置并检查」**。
@@ -56,13 +56,15 @@ python examples/01_quick_check.py --account YOUR_ACCOUNT_ID
 
 ## 配合 AI 编程助手（Cursor / Claude Code / Codex）
 
-由于外部策略运行在标准 Python 环境中，你可以直接让 AI 帮你编写、重构和调试策略，只要在提示词里明确两条约定：
+直接将 [官方 AI 助手接入提示词](ai-agent-prompt.md) 复制给你的 AI 助手，即可自动定位 QB 独立 Python 环境、配置 VS Code 并遵守交易安全规则。
 
-1. 使用 QB 提供的 Python 解释器路径运行脚本；
-2. 脚本第一行固定写 `import quantx_bigqmt.auto`，行情读取优先使用 `xtdata.get_market_data_ex(..., dividend_type="none")`，参考 [接口适配清单](api-compatibility.md) 避开暂不支持的函数。
+## 运行环境注意事项
+
+- **代理模式**：如本机使用代理软件，请开启 **TUN 模式**，关闭「系统代理」，否则大 QMT 会停止全部 Python 策略。
+- **权限说明**：日常运行请使用普通用户权限；仅在「设置」页主动开启 QMT 自动登录（默认关闭）时才需要管理员权限。
 
 ## 下一步
 
-- 查阅全部支持/暂不支持的函数：[接口适配清单（v1.2.14）](api-compatibility.md)
+- 查阅全部支持/暂不支持的函数：[接口适配清单](api-compatibility.md)
 - 批量采集 1 分钟 K 线并存入 SQLite：运行 [`examples/02_fetch_1m_sqlite.py`](../examples/02_fetch_1m_sqlite.py)
 - 遇到连接或报错问题：查看 [常见问题 FAQ](faq.md) 或提 [GitHub Issue](https://github.com/QuantX-Asia/quantx-bridge/issues)

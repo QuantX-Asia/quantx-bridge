@@ -1,6 +1,6 @@
-# QuantX Bridge 1.2.14 接口适配清单
+# QuantX Bridge 接口适配清单（v1.2.15 / Runtime 1.2.18）
 
-QuantX Bridge 的接入方式是在策略脚本第一行加入 `import quantx_bigqmt.auto`，其余代码沿用标准 `xtquant` 写法。
+QuantX Bridge 的接入方式是在策略脚本第一行加入 `import quantx_bigqmt.auto`，其余代码沿用标准 `xtquant` 写法。本清单基于 `QMT Runtime 1.2.18`（v1.2.14 逐项核对，v1.2.15 沿用同一桥接核心）整理。
 
 常用的股票行情、下单、撤单、查询与异步回报接口均可直接使用；期货期权、千档盘口、银证转账、智能算法单等暂不支持，详见下文第五部分。
 
