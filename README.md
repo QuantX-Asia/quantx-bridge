@@ -5,7 +5,7 @@
 <h1 align="center">QuantX Bridge (QB)</h1>
 
 <p align="center">
-  <strong>外部 Python 直连大 QMT 的桌面桥接客户端 —— 只加一行代码，零进程注入，沿用原版 <code>xtquant</code> 写法</strong>
+  <strong>外部 Python 与 AI 编程助手（Cursor / Claude Code / Codex）直连大 QMT 的桌面桥接客户端 —— 只加一行代码，零进程注入，沿用原版 <code>xtquant</code> 写法</strong>
 </p>
 
 <p align="center">
@@ -63,6 +63,15 @@
 - **希望有人持续维护与排障，不想把时间耗在折腾底层胶水代码上**：官方安装包直装即用，免费测 7 天，跑通再决定。
 
 > **明确不适合的场景（如实告知）**：如果你的策略强依赖**期货/期权合约交易、千档全速盘口、银证转账、智能算法单或两融专项明细查询**，QB `v1.2.15` 当前暂不支持这些类别，建议先核对 [接口适配清单](docs/api-compatibility.md) 再决定。
+
+## 原生支持 AI 编程（Cursor / Claude Code / Codex / WorkBuddy）
+
+QuantX Bridge 客户端内置 **「本地与 AI」** 专属面板，并随安装包提供 **[官方 AI 助手接入提示词](docs/ai-agent-prompt.md)**，让你直接用自然语言指挥 AI 写策略、跑行情、查持仓与模拟联调：
+
+1. **自动定位独立环境**：AI 通过提示词自动读取 QB 独立 Python 解释器路径与数据目录，不污染系统 Python，也不用手工配环境变量。
+2. **一行代码无缝接管**：AI 生成的标准 `xtquant` 策略，只需在入口文件顶部加上 `import quantx_bigqmt.auto` 即可直连本机大 QMT 运行。
+3. **内置 7 条 AI 交易安全铁律**：提示词默认约束 AI——下单前必须先向用户汇报标的/方向/数量/价格并获得明确确认、默认只在模拟账户验证、遇到 `-1` 绝不盲目重发、不得触碰授权码与交易密码。
+4. **配套 550+ 篇「复制给 AI」中文文档**：官网 [quantx.asia/docs/](https://quantx.asia/docs/) 的 QMT / QB / PTrade 接口页均支持纯文本 Markdown 与一键复制给 AI，大幅降低 AI 写错接口参数的幻觉率。
 
 ## 客户端界面一览
 

@@ -21,7 +21,8 @@
 3. **Reconnect Receipt Replay**: Automatically replays missed order and trade callbacks after temporary disconnects (up to 2,000 events / 4 MB per channel), and explicitly emits `SDK_RECEIPT_GAP` if exceeded.
 4. **Order Priority & Low Local Latency**: Orders are prioritized ahead of heavy market data queries; timer-mode local bridge ping measures ~5 ms.
 5. **Reproducible Market Data Benchmark (Runtime 1.2.18)**: Warm full scan of CSI 300 1-minute bars (300 stocks x 241 bars = 72,300 bars, `dividend_type="none"`) completes in 1.78 s (168.7 stocks/s); idempotent SQLite WAL save completes in 76.6 ms; 10-round continuous stress test achieved 100% success with 0 disconnects.
-6. **Desktop Client UX & No Re-Paste Upgrades**: Guided setup, itemized self-check, 1-click isolated Python environment creation, AI/IDE integration panel with official AI agent prompt, and routine upgrades (`1.2.14 -> 1.2.15`) require no re-pasting or restarting of the QMT bridge script.
+6. **Native AI Coding Agent Workflow (Cursor / Claude Code / Codex / WorkBuddy)**: Ships with a built-in "Local & AI" panel, an official AI agent prompt (`docs/ai-agent-prompt.md`) with 7 strict trading safety rules (auto-locating QB's isolated Python env, explicit confirmation before any order, sim-first, no blind retry on `-1`), and 550+ AI-readable Markdown docs at https://quantx.asia/docs/.
+7. **Desktop Client UX & No Re-Paste Upgrades**: Guided setup, itemized self-check, 1-click isolated Python environment creation, and routine upgrades (`1.2.14 -> 1.2.15`) require no re-pasting or restarting of the QMT bridge script.
 
 ## Explicit API Compatibility Boundaries (v1.2.15 / Runtime 1.2.18)
 
