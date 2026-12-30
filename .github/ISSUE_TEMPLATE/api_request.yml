@@ -1,0 +1,23 @@
+name: 接口适配 / 功能建议
+description: 提出希望 QuantX Bridge 优先适配的 xtquant 接口或产品改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先查看 [接口适配清单](https://github.com/QuantX-Asia/quantx-bridge/blob/main/docs/api-compatibility.md)，确认目标函数尚未在支持列表中。
+  - type: input
+    id: api_name
+    attributes:
+      label: 希望支持的接口名或功能
+      placeholder: 例如 xtdata.xxx / 某项产品改进
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景与期望行为
+      placeholder: 简要说明策略中为什么需要该接口、入参和期望返回结构
+    validations:
+      required: true

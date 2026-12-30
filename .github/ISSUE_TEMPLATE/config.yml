@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: QuantX Bridge 官网产品页与 7 天免费试用
+    url: https://quantx.asia/products/quantx-bridge/
+    about: 查看最新版本说明、演示视频与定价规则
+  - name: 在线接口文档（QMT / QB / PTrade）
+    url: https://quantx.asia/docs/qb/
+    about: 浏览完整中文接口文档与示例
