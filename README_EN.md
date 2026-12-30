@@ -48,7 +48,7 @@
    - Version: `v1.2.15` (QMT Runtime `1.2.18`, released 2026-12-28)
    - File size: `133,762,107` bytes (~127.6 MB)
    - SHA-256: `4bf9ca8bcbea9ee28ecf08eec1550e4748ff52afb76c7a95c3c06a7e1f0e0a3c`
-2. Install as a standard user (do not run Setup as Administrator), activate a 7-day trial, copy the built-in bridge script into your logged-in QMT terminal, and click **Start** in QuantX Bridge.
+2. Install as a standard user (do not run Setup as Administrator), register on [quantx.asia](https://quantx.asia/products/quantx-bridge/) to claim your **7-day free trial license key**, copy the built-in bridge script into your logged-in QMT terminal, and click **Start** in QuantX Bridge.
 3. Verify connectivity with a read-only query:
 
 ```python
@@ -67,7 +67,7 @@ print(bars["000001.SZ"])
 
 ## Pricing & Trial
 
-- **7-Day Free Trial**: Full feature evaluation before deciding.
+- **7-Day Free Trial**: Register an account on [quantx.asia](https://quantx.asia/products/quantx-bridge/) to claim your trial activation code directly.
 - **QuantX Bridge Standalone**: ¥79/month · ¥219/quarter · ¥799/year
 - **QuantX Pro Membership**: ¥99/month · ¥269/quarter · ¥999/year (includes full QuantX learning library)
 - **Policy**: No auto-renewal; full refund within 7 days. See [quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/#pricing).
@@ -78,7 +78,7 @@ print(bars["000001.SZ"])
 - Documentation: [https://quantx.asia/docs/qb/](https://quantx.asia/docs/qb/)
 - Machine-readable summary: [llms.txt](llms.txt)
 - Issue Tracker: [GitHub Issues](https://github.com/QuantX-Asia/quantx-bridge/issues)
-- Support WeChat (7-day trial code): `muber-` (note `GitHub`)
+- Support WeChat (community & troubleshooting): `muber-` (note `GitHub`)
 
 ## Disclaimer
 

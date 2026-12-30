@@ -86,7 +86,7 @@
 
 ### 2. 三步完成接入
 
-1. **激活与配置**：解压并安装 QuantX Bridge，领取 7 天测试码完成激活；在「配置」页添加授权资金账号，复制内置桥接策略，配置或自动创建 Python 环境。
+1. **注册官网领测试码并配置**：前往 [quantx.asia](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可直接领取 **7 天免费测试码**；解压安装 QuantX Bridge 完成激活后，在「配置」页添加授权资金账号、复制内置桥接策略，并自动创建或指定 Python 环境。
 2. **运行 QMT 桥接策略**：在已登录的大 QMT 客户端中粘贴并运行桥接策略，随后在 QB 首页确认连接就绪并点击 **「启动」**。
 3. **外部 Python 加一行导入**：在你的脚本顶部放入 `import quantx_bigqmt.auto`，直接运行即可。
 
@@ -189,17 +189,17 @@ finally:
 
 ## 定价与免费试用
 
-- **7 天免费测试**：新用户免费领取完整功能 7 天测试码，先在自己电脑跑通再决定。
+- **7 天免费测试**：前往 [quantx.asia](https://quantx.asia/products/quantx-bridge/) **注册网站账号即可直接领取**完整功能 7 天测试码，先在自己电脑跑通再决定。
 - **QuantX Bridge 单买**：¥79 / 月 · ¥219 / 季 · ¥799 / 年
 - **Pro 全栈会员**：¥99 / 月 · ¥269 / 季 · ¥999 / 年（含 QuantX 平台全部量化学习资料）
 - **透明规则**：**不自动续费**，**7 天内可全额退款**；最新说明以 [QuantX 官网产品页](https://quantx.asia/products/quantx-bridge/#pricing) 为准。
 
-## 领取测试码与技术支持
+## 获取测试码与技术支持
 
-- **官网产品页**：[https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/)
+- **注册领取 7 天测试码（官网自助）**：[https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/)（注册网站账号即可领取授权码）
 - **问题反馈 / 接口需求**：欢迎直接提 [GitHub Issues](https://github.com/QuantX-Asia/quantx-bridge/issues)（附上 QB 版本号、Python 版本与报错截图）
 - **B 站主页（量化实战教程）**：[https://space.bilibili.com/1949596213](https://space.bilibili.com/1949596213)
-- **客服微信**：`muber-`（添加时请备注 `GitHub` 或 `测试码`，领取 7 天测试码与一对一报错排查）
+- **客服微信**：`muber-`（添加时请备注 `GitHub`，用于加入交流群与一对一报错排查）
 
 <details>
 <summary>展开查看客服微信二维码</summary>

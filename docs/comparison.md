@@ -67,6 +67,5 @@ QuantX Bridge 在通道层内置回报缓冲与重连补发机制（单频道最
 
 ## 四、如何快速验证是否适合你？
 
-1. 下载官方最新稳定包：[QuantXBridge.zip（v1.2.15）](https://license.quantx.asia/qb/QuantXBridge.zip)
-2. 联系客服微信 `muber-`（备注 `GitHub`）免费领取 **7 天完整功能测试码**；
-3. 按 [快速开始](quickstart.md) 跑一遍只读自检 [`examples/01_quick_check.py`](../examples/01_quick_check.py) 与你自己的模拟策略，亲自对比稳定性和开发体验后再决定是否续用。
+1. 前往官网 [https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/) 注册网站账号并自助领取 **7 天免费测试授权码**，同时下载最新稳定包（[QuantXBridge.zip](https://license.quantx.asia/qb/QuantXBridge.zip)）；
+2. 按 [快速开始](quickstart.md) 跑一遍只读自检 [`examples/01_quick_check.py`](../examples/01_quick_check.py) 与你自己的模拟策略，亲自对比稳定性和开发体验后再决定是否续用。
