@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="README.md">中文文档</a> ·
-  <a href="https://license.quantx.asia/qb/QuantXBridge.zip">Download Windows Installer (v1.2.15)</a> ·
-  <a href="https://quantx.asia/products/quantx-bridge/">Official Website</a> ·
-  <a href="https://quantx.asia/docs/qb/">Online Docs</a> ·
+  <a href="https://quantx.asia/products/quantx-bridge/">Official Website & Download (v1.2.15)</a> ·
+  <a href="https://quantx.asia/docs/">550+ Docs (QMT / QB / PTrade)</a> ·
+  <a href="https://quantx.asia/learn/">Quant Learning Path</a> ·
   <a href="docs/comparison.md">Comparison</a> ·
   <a href="docs/api-compatibility.md">API Matrix</a>
 </p>

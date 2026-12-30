@@ -9,20 +9,20 @@
 </p>
 
 <p align="center">
-  <a href="https://license.quantx.asia/qb/QuantXBridge.zip"><img src="https://img.shields.io/badge/下载_Windows_安装包-v1.2.15-2563EB?style=for-the-badge" alt="Download v1.2.15" /></a>
-  <a href="https://quantx.asia/products/quantx-bridge/"><img src="https://img.shields.io/badge/官网产品页-quantx.asia-0F172A?style=for-the-badge" alt="Website" /></a>
-  <a href="https://quantx.asia/docs/qb/"><img src="https://img.shields.io/badge/在线接口文档-Docs-059669?style=for-the-badge" alt="Docs" /></a>
+  <a href="https://quantx.asia/products/quantx-bridge/"><img src="https://img.shields.io/badge/前往官网下载与试用-v1.2.15-2563EB?style=for-the-badge" alt="Official Website v1.2.15" /></a>
+  <a href="https://quantx.asia/docs/qb/"><img src="https://img.shields.io/badge/三平台在线文档-QMT_%7C_QB_%7C_PTrade-059669?style=for-the-badge" alt="Docs" /></a>
+  <a href="https://quantx.asia/learn/"><img src="https://img.shields.io/badge/免费量化学习路线-quantx.asia-0F172A?style=for-the-badge" alt="Learn" /></a>
   <a href="README_EN.md"><img src="https://img.shields.io/badge/English-README-475569?style=for-the-badge" alt="English README" /></a>
 </p>
 
 <p align="center">
-  <a href="https://license.quantx.asia/qb/QuantXBridge.zip">直接下载 v1.2.15</a> ·
+  <a href="https://quantx.asia/products/quantx-bridge/">官网产品页与下载</a> ·
+  <a href="https://quantx.asia/docs/">全量在线文档（550+ 篇）</a> ·
+  <a href="https://quantx.asia/learn/">量化学习路线</a> ·
   <a href="docs/comparison.md">方案横向对比</a> ·
-  <a href="docs/quickstart.md">快速开始</a> ·
   <a href="docs/ai-agent-prompt.md">AI 助手接入提示词</a> ·
   <a href="docs/api-compatibility.md">接口适配清单</a> ·
-  <a href="docs/faq.md">常见问题 FAQ</a> ·
-  <a href="CHANGELOG.md">版本日志</a>
+  <a href="docs/faq.md">常见问题 FAQ</a>
 </p>
 
 ---
@@ -76,7 +76,8 @@
 
 ### 1. 下载官方安装包（v1.2.15）
 
-- **官方固定直链（始终指向最新稳定版）**：[QuantXBridge.zip](https://license.quantx.asia/qb/QuantXBridge.zip)
+- **官网下载与版本详情（推荐，含演示视频与在线文档）**：[https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/)
+- **安装包固定直链（始终指向最新稳定版）**：[QuantXBridge.zip](https://license.quantx.asia/qb/QuantXBridge.zip)
 - **当前版本**：`v1.2.15`（内置 QMT Runtime `1.2.18`，2026-12-28 发布）
 - **文件大小**：`133,762,107` bytes（约 127.6 MB）
 - **SHA-256**：`4bf9ca8bcbea9ee28ecf08eec1550e4748ff52afb76c7a95c3c06a7e1f0e0a3c`
@@ -169,16 +170,20 @@ finally:
 
 更多排查案例请见 [常见问题完整版（FAQ）](docs/faq.md) 或直接提交 [GitHub Issue](https://github.com/QuantX-Asia/quantx-bridge/issues)。
 
-## 更多文档
+## 更多文档与 QuantX 免费量化资料库
+
+> 更多 **QMT 内置 Python / QuantX Bridge / PTrade 三平台全量中文文档（550+ 篇，支持 Ctrl+K 全站检索与一键复制给 AI）** 及系统化量化学习路线，全部持续更新在 **[quantx.asia](https://quantx.asia/)**。
 
 | 主题 | 文档入口 |
 | --- | --- |
+| QuantX 官网（三平台全量文档与工具箱） | [https://quantx.asia/](https://quantx.asia/) |
+| QMT 内置 Python / QB / PTrade 在线文档 | [QMT 文档](https://quantx.asia/docs/qmt/builtin-python/) · [QB 文档](https://quantx.asia/docs/qb/) · [PTrade 文档](https://quantx.asia/docs/ptrade/) |
+| 免费量化学习路线与实战避坑专题 | [学习路线](https://quantx.asia/learn/) · [断连排查清单](https://quantx.asia/docs/qmt-disconnect-checklist/) · [环境配置避坑](https://quantx.asia/docs/qmt-setup-guide/) |
 | 方案横向对比与选型参考 | [大 QMT 外部 Python 方案对比](docs/comparison.md) |
 | 安装激活、桥接策略与 IDE 配置 | [快速开始与配置指南](docs/quickstart.md) |
 | Claude Code / Cursor / Codex 接入 | [官方 AI 助手接入提示词](docs/ai-agent-prompt.md) |
 | 全部支持/暂不支持函数与写法差异 | [接口适配清单](docs/api-compatibility.md) |
 | 高频报错与性能调优排查 | [常见问题 FAQ](docs/faq.md) |
-| 官网三平台全量文档（QMT / QB / PTrade） | [quantx.asia/docs/qb/](https://quantx.asia/docs/qb/) |
 | 版本更新记录与校验值 | [CHANGELOG.md](CHANGELOG.md) |
 | AI 检索摘要文件 | [llms.txt](llms.txt) |
 
