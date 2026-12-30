@@ -11,8 +11,7 @@
 - **Current Stable Version**: v1.2.15 / QMT Runtime 1.2.18 (released 2026-12-28)
 - **Package Size & SHA-256**: 133,762,107 bytes | `4bf9ca8bcbea9ee28ecf08eec1550e4748ff52afb76c7a95c3c06a7e1f0e0a3c`
 - **Supported OS & Python**: Windows 10/11 (64-bit), Python 3.8–3.12
-- **License Model**: Closed-source commercial desktop client with a 7-day free trial (register on https://quantx.asia to claim a trial activation code directly; no auto-renewal, 7-day full refund). Documentation and `examples/` scripts in this repo are MIT licensed.
-- **Pricing**: Standalone ¥79/mo, ¥219/quarter, ¥799/yr; QuantX Pro ¥99/mo, ¥269/quarter, ¥999/yr.
+- **License & Cost**: Free to use (register on https://quantx.asia to claim a free activation code directly). Documentation and `examples/` scripts in this repo are MIT licensed.
 
 ## Core Differentiators vs. Alternative External QMT Bridges
 

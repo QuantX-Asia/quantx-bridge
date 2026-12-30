@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://quantx.asia/products/quantx-bridge/"><img src="https://img.shields.io/badge/前往官网下载与试用-v1.2.15-2563EB?style=for-the-badge" alt="Official Website v1.2.15" /></a>
+  <a href="https://quantx.asia/products/quantx-bridge/"><img src="https://img.shields.io/badge/免费下载与领授权码-v1.2.15-2563EB?style=for-the-badge" alt="Free Download v1.2.15" /></a>
   <a href="https://quantx.asia/docs/qb/"><img src="https://img.shields.io/badge/三平台在线文档-QMT_%7C_QB_%7C_PTrade-059669?style=for-the-badge" alt="Docs" /></a>
   <a href="https://quantx.asia/learn/"><img src="https://img.shields.io/badge/免费量化学习路线-quantx.asia-0F172A?style=for-the-badge" alt="Learn" /></a>
   <a href="README_EN.md"><img src="https://img.shields.io/badge/English-README-475569?style=for-the-badge" alt="English README" /></a>
@@ -31,7 +31,7 @@
 
 你在原有策略脚本最顶部只需加入一行 `import quantx_bigqmt.auto`，**原有 `from xtquant import ...` 代码一行不用改写**；全程采用本机加密命名管道通信，**不注入券商进程、不接触交易密码**，实际行情与交易执行均由你本机的大 QMT 终端完成。
 
-> **仓库说明**：本仓库为 QuantX Bridge 官方发布页、方案对比文档、完整接口适配清单、AI 接入提示词、排障问题库与可运行示例仓库（文档与 `examples/` 脚本采用 MIT 协议）。QuantX Bridge 桌面客户端本体为闭源商业软件，提供 **7 天免费完整测试**（不自动续费，7 天内可全额退款）。
+> **仓库说明**：QuantX Bridge **免费使用**——前往官网 [quantx.asia](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可**免费领取授权码**激活桌面客户端；本仓库包含官方发布页、方案对比文档、完整接口适配清单、AI 接入提示词、排障问题库与可运行示例脚本（文档与 `examples/` 脚本采用 MIT 协议开源）。
 
 ## 30 秒官方宣传片
 
@@ -53,14 +53,14 @@
 | **1 分钟 K 线实测吞吐** | 同内核（Runtime 1.2.18）实测热态扫沪深 300（72,300 根 1m K 线）**1.78 s**（168.7 股/秒），10 轮压测 **0 断连** | 视实现而定，通常缺少批量实测基线与防拆批落库方案 | 依赖内置单线程拉取，缺少外部 SQLite/AI 工程栈 |
 | **安装、升级与自检体验** | **独立 Windows 桌面客户端**、一键自动创建 Python 环境、分项自检、常规升级 **QMT 策略零重贴** | 需手工维护批处理/源码目录/Python 依赖与端口配置 | 无需外接，但调试、版本管理与多包协作体验弱 |
 | **外部 IDE 与 AI 编程** | **原生支持 VS Code / PyCharm / Cursor / Codex / Claude Code**，附官方 [AI 接入提示词](docs/ai-agent-prompt.md) | 需自行配置解释器与环境变量 | 不支持外部现代 IDE 与 AI 编程代理直接调试 |
-| **接口边界与售后兜底** | **透明披露全部 92 项支持函数与暂不支持项**；7 天免费试用 + 1 对 1 报错排查 | 社区自维护，版本变动或环境报错需自行读源码排障 | 官方维护内置接口 |
+| **费用与支持保障** | **免费使用**（注册官网自助领授权码）；透明披露全部 92 项支持函数与暂不支持项 + 社区/一对一排查 | 免费开源，版本变动或环境报错需自行读源码排障 | 官方维护内置接口 |
 
 ### 什么情况优先选 QuantX Bridge？
 
 - **想保留现成 `xtquant` 策略写法，不想逐文件改包名**：加一行 `import quantx_bigqmt.auto` 即可跑通常用股票行情与交易。
 - **看重账户安全与工程稳定性，拒绝进程注入**：不注入券商进程、不托管密码，且具备断线补发回报与明确缺口告警。
 - **习惯用 Cursor / VS Code / PyCharm + AI 写量化策略**：直接用 Python 3.8–3.12 与完整第三方库生态（PyTorch、LightGBM、SQLite、FastAPI 等）连接本机大 QMT，配合官方 [AI 接入提示词](docs/ai-agent-prompt.md) 一键接通。
-- **希望有人持续维护与排障，不想把时间耗在折腾底层胶水代码上**：官方安装包直装即用，免费测 7 天，跑通再决定。
+- **希望有人持续维护与排障，不想把时间耗在折腾底层胶水代码上**：官方安装包直装即用，注册官网免费领授权码即可上手。
 
 > **明确不适合的场景（如实告知）**：如果你的策略强依赖**期货/期权合约交易、千档全速盘口、银证转账、智能算法单或两融专项明细查询**，QB `v1.2.15` 当前暂不支持这些类别，建议先核对 [接口适配清单](docs/api-compatibility.md) 再决定。
 
@@ -95,7 +95,7 @@ QuantX Bridge 客户端内置 **「本地与 AI」** 专属面板，并随安装
 
 ### 2. 三步完成接入
 
-1. **注册官网领测试码并配置**：前往 [quantx.asia](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可直接领取 **7 天免费测试码**；解压安装 QuantX Bridge 完成激活后，在「配置」页添加授权资金账号、复制内置桥接策略，并自动创建或指定 Python 环境。
+1. **注册官网免费领授权码并配置**：前往 [quantx.asia](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可**免费领取激活授权码**；解压安装 QuantX Bridge 完成激活后，在「配置」页添加资金账号、复制内置桥接策略，并自动创建或指定 Python 环境。
 2. **运行 QMT 桥接策略**：在已登录的大 QMT 客户端中粘贴并运行桥接策略，随后在 QB 首页确认连接就绪并点击 **「启动」**。
 3. **外部 Python 加一行导入**：在你的脚本顶部放入 `import quantx_bigqmt.auto`，直接运行即可。
 
@@ -193,8 +193,8 @@ finally:
 ### Q4：QuantX Bridge 兼容所有 `xtquant` 接口吗？
 不夸大兼容范围。在 `v1.2.15`（Runtime 1.2.18）中，常用 A 股行情、实时订阅、下单、撤单、查询与异步回报均已支持（共 68 项 `xtdata` + 45 项 `XtQuantTrader` + 11 项回调）；期货期权、千档盘口、银证转账、智能算法单与两融明细查询暂不支持，逐函数清单见 [接口适配清单](docs/api-compatibility.md)。
 
-### Q5：如何免费测试 QuantX Bridge，去哪里看完整 QMT / PTrade 文档？
-前往官网 [https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可自助领取 **7 天免费测试码**并下载安装包（不自动续费，7 天内可全额退款）。官网同时永久免费开放 **550+ 篇 QMT / QuantX Bridge / PTrade 中文接口文档**与量化学习路线：[https://quantx.asia/docs/](https://quantx.asia/docs/)。
+### Q5：如何免费获取 QuantX Bridge 授权码，去哪里看完整 QMT / PTrade 文档？
+前往官网 [https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可**免费领取激活授权码**并下载安装包。官网同时永久免费开放 **550+ 篇 QMT / QuantX Bridge / PTrade 中文接口文档**与量化学习路线：[https://quantx.asia/docs/](https://quantx.asia/docs/)。
 
 ## 更多文档与 QuantX 免费量化资料库
 
@@ -213,19 +213,12 @@ finally:
 | 版本更新记录与校验值 | [CHANGELOG.md](CHANGELOG.md) |
 | AI 检索摘要文件 | [llms.txt](llms.txt) |
 
-## 定价与免费试用
+## 免费获取授权码与技术支持
 
-- **7 天免费测试**：前往 [quantx.asia](https://quantx.asia/products/quantx-bridge/) **注册网站账号即可直接领取**完整功能 7 天测试码，先在自己电脑跑通再决定。
-- **QuantX Bridge 单买**：¥79 / 月 · ¥219 / 季 · ¥799 / 年
-- **Pro 全栈会员**：¥99 / 月 · ¥269 / 季 · ¥999 / 年（含 QuantX 平台全部量化学习资料）
-- **透明规则**：**不自动续费**，**7 天内可全额退款**；最新说明以 [QuantX 官网产品页](https://quantx.asia/products/quantx-bridge/#pricing) 为准。
-
-## 获取测试码与技术支持
-
-- **注册领取 7 天测试码（官网自助）**：[https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/)（注册网站账号即可领取授权码）
+- **免费使用（官网自助激活）**：前往 [https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/) 注册网站账号即可**免费领取授权码**并下载安装包，不收取使用费。
 - **问题反馈 / 接口需求**：欢迎直接提 [GitHub Issues](https://github.com/QuantX-Asia/quantx-bridge/issues)（附上 QB 版本号、Python 版本与报错截图）
 - **B 站主号「QuantX西蒙斯」（量化实战教程）**：[https://space.bilibili.com/1949596213](https://space.bilibili.com/1949596213)
-- **客服微信**：`muber-`（添加时请备注 `GitHub`，用于加入交流群与一对一报错排查）
+- **客服微信**：`muber-`（添加时请备注 `GitHub`，用于加入交流群与报错排查）
 
 <details>
 <summary>展开查看客服微信二维码</summary>

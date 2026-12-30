@@ -19,7 +19,7 @@
 | **部署与日常升级** | Windows 安装包一键安装、图形界面分项自检、一键自动创建独立 Python 环境；常规升级后 **QMT 侧桥接策略无需重新粘贴** | 需自行配 Python 依赖、处理批处理启动报错、核对端口与配置文件 | 零外部部署，但第三方包与调试受限 |
 | **AI 编程友好度** | 内置「本地与 AI」面板，一键复制解释器路径 / VS Code 打开，适配 Cursor / Claude Code / Codex | 需自行配置虚拟环境与上下文说明 | 难以让 AI 代理直接本地运行并自动化验证 |
 | **兼容范围透明度** | 公开列出 **全部 92 项支持函数（区分已实测/已适配）与全部暂不支持类别** | 部分接口兼容差异需踩坑或查源码确认 | 完整支持内置 API |
-| **支持与保障** | 7 天免费完整试用、不自动续费、7 天内可全额退款，提供一对一报错排查 | 免费开源（MIT 等），问题主要靠社区 Issue 自助解决 | 券商常规支持 |
+| **费用与支持** | **免费使用**（注册官网自助领授权码），提供社区与报错排查支持 | 免费开源（MIT 等），问题主要靠社区 Issue 自助解决 | 券商常规支持 |
 
 ---
 
@@ -50,8 +50,8 @@ QuantX Bridge 在通道层内置回报缓冲与重连补发机制（单频道最
 - 连续 10 轮批量压测（500 股次、120,500 根 K 线）**100% 成功、0 断连、0 空数据、进程 0 重启**；
 - 配套的 SQLite WAL 增量落盘脚本（[`examples/02_fetch_1m_sqlite.py`](../examples/02_fetch_1m_sqlite.py)）写入 72,300 根仅需 **76.6 ms**。
 
-### 5. 商业级客户端体验，省下折腾环境的时间
-量化时间应该花在策略与风控上，而不是每天修批处理脚本、查端口冲突、重贴 QMT 代码。QuantX Bridge 提供图形化配置向导、分项自检、一键创建独立 Python 环境、常规升级免重贴策略，以及 7 天免费完整试用与一对一技术排查。
+### 5. 开箱即用的桌面端体验，省下折腾环境的时间
+量化时间应该花在策略与风控上，而不是每天修批处理脚本、查端口冲突、重贴 QMT 代码。QuantX Bridge 提供图形化配置向导、分项自检、一键创建独立 Python 环境、常规升级免重贴策略，免费注册官网即可激活使用。
 
 ---
 
@@ -67,5 +67,5 @@ QuantX Bridge 在通道层内置回报缓冲与重连补发机制（单频道最
 
 ## 四、如何快速验证是否适合你？
 
-1. 前往官网 [https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/) 注册网站账号并自助领取 **7 天免费测试授权码**，同时下载最新稳定包（[QuantXBridge.zip](https://license.quantx.asia/qb/QuantXBridge.zip)）；
-2. 按 [快速开始](quickstart.md) 跑一遍只读自检 [`examples/01_quick_check.py`](../examples/01_quick_check.py) 与你自己的模拟策略，亲自对比稳定性和开发体验后再决定是否续用。
+1. 前往官网 [https://quantx.asia/products/quantx-bridge/](https://quantx.asia/products/quantx-bridge/) 注册网站账号并**免费领取激活授权码**，同时下载最新稳定包（[QuantXBridge.zip](https://license.quantx.asia/qb/QuantXBridge.zip)）；
+2. 按 [快速开始](quickstart.md) 跑一遍只读自检 [`examples/01_quick_check.py`](../examples/01_quick_check.py) 与你自己的模拟策略，验证通路稳定性与开发体验。

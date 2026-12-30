@@ -26,7 +26,6 @@ DEALINGS IN THE SOFTWARE.
 Notice Regarding QuantX Bridge Desktop Application & Runtime Binaries:
 
 The QuantX Bridge desktop application, installer packages (`QuantXBridge.zip`),
-and compiled runtime components are proprietary commercial software owned by
-QuantX. They are NOT covered by the MIT License above. Use of the QuantX
-Bridge software is governed by the QuantX Terms of Service:
-https://quantx.asia/terms/
+and compiled runtime components are provided free to use by QuantX (free
+activation via https://quantx.asia/). They are governed by the QuantX Terms of
+Service: https://quantx.asia/terms/
