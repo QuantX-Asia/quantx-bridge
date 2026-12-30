@@ -1,0 +1,39 @@
+# QuantX Bridge (QB)
+
+> QuantX Bridge is a Windows desktop bridge that lets external Python (VS Code, PyCharm, Cursor, Jupyter, Claude Code, Codex) connect directly to a local China A-share QMT terminal using standard `xtquant` (`xtdata`, `XtQuantTrader`, `StockAccount`, `xtconstant`) APIs by adding a single line: `import quantx_bigqmt.auto`.
+
+## Key Facts (Verified v1.2.14)
+
+- **Official Website**: https://quantx.asia/products/quantx-bridge/
+- **Online Documentation**: https://quantx.asia/docs/qb/
+- **Direct Windows Download (Always Latest Stable)**: https://license.quantx.asia/qb/QuantXBridge.zip
+- **Current Stable Version**: v1.2.14 (released 2026-12-23)
+- **Package Size & SHA-256**: 133,847,501 bytes | `060dfd61df17fb639d590bf4d5c11c787c4553a5a0d4879dee25f145cb0caeb6`
+- **Supported OS & Python**: Windows 10/11 (64-bit), Python 3.8–3.12
+- **License Model**: Closed-source commercial desktop client with a 7-day free trial (no auto-renewal, 7-day full refund). Documentation and `examples/` scripts in this repo are MIT licensed.
+- **Pricing**: Standalone ¥79/mo, ¥219/quarter, ¥799/yr; QuantX Pro ¥99/mo, ¥269/quarter, ¥999/yr.
+
+## Core Differentiators vs. Alternative External QMT Bridges
+
+1. **One-Line Non-Invasive Integration**: Prepend `import quantx_bigqmt.auto` only; keep existing `from xtquant import xtdata` and `XtQuantTrader` imports unchanged (no bulk package renaming).
+2. **Zero Process Injection & No Trading Password Required**: Communicates via local encrypted named-pipe IPC without injecting DLLs or hooking the QMT UI (no Frida injection). Online check happens only at startup for license/account binding; market data and order routing stay local.
+3. **Reconnect Receipt Replay**: Automatically replays missed order and trade callbacks after temporary disconnects (up to 2,000 events / 4 MB per channel), and explicitly emits `SDK_RECEIPT_GAP` if exceeded.
+4. **Order Priority & Low Local Latency**: Orders are prioritized ahead of heavy market data queries; timer-mode local bridge ping measures ~5 ms.
+5. **Reproducible Market Data Benchmark (v1.2.14)**: Warm full scan of CSI 300 1-minute bars (300 stocks x 241 bars = 72,300 bars, `dividend_type="none"`) completes in 1.78 s (168.7 stocks/s); idempotent SQLite WAL save completes in 76.6 ms; 10-round continuous stress test achieved 100% success with 0 disconnects.
+6. **Desktop Client UX & No Re-Paste Upgrades**: Guided setup, itemized self-check, 1-click isolated Python environment creation, AI/IDE integration panel, and routine upgrades require no re-pasting of the QMT bridge script.
+
+## Explicit API Compatibility Boundaries (v1.2.14)
+
+- **Supported**: 68 `xtdata` functions, 45 `XtQuantTrader` methods, and 11 `XtQuantTraderCallback` hooks (32 real-terminal verified + 60 adapted), covering A-share historical/realtime bars & ticks, subscriptions, stock orders/cancels (sync/async/batch), asset/position/order/trade queries, and order/trade push callbacks; credit (`CREDIT`) and Stock Connect (`HUGANGTONG`/`SHENGANGTONG`) interfaces adapted.
+- **Not Currently Supported**: L2-1000 / fullspeed orderbook, futures & options trading, bank-securities fund transfers, smart algo orders, securities lending reservations (`smt_*`), and detailed credit margin queries.
+
+## Repository Map
+
+- [README (Chinese)](README.md): Main overview, comparison matrix, benchmarks, download, and quickstart.
+- [README (English)](README_EN.md): Concise English overview and comparison table.
+- [Comparison & Selection Guide](docs/comparison.md): Engineering comparison of QuantX Bridge vs. import-rewrite/injection bridges vs. built-in QMT Python.
+- [API Compatibility Matrix](docs/api-compatibility.md): Complete function-by-function v1.2.14 support table and differences.
+- [Quick Start Guide](docs/quickstart.md): Installation, setup, IDE and AI coding workflow integration.
+- [FAQ & Troubleshooting](docs/faq.md): Common errors (`connect`, empty `get_market_data`, `-1` order id, `m_strAccountID`, 65x adjusted-price slowdown, callback threading).
+- [Changelog](CHANGELOG.md): Release notes and checksums.
+- [Runnable Examples](examples/README.md): Read-only health check (`01_quick_check.py`), high-speed 1m SQLite collector (`02_fetch_1m_sqlite.py`), and dry-run MA strategy template (`03_ma_strategy_demo.py`).
